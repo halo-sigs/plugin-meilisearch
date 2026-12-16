@@ -50,7 +50,8 @@ tasks.named('classes') {
 }
 
 halo {
-    version = '2.22'
+    imageName = 'halohub/halo-dev'
+    version = '2.28.0-beta.4'
 }
 
 haloPlugin {

@@ -2,7 +2,8 @@ import { VLoading } from '@halo-dev/components'
 import { definePlugin } from '@halo-dev/ui-shared'
 import 'uno.css'
 import { defineAsyncComponent, markRaw } from 'vue'
-import SimpleIconsMeilisearch from '~icons/simple-icons/meilisearch?color=#FF5CAA'
+import SimpleIconsMeilisearch from '~icons/simple-icons/meilisearch'
+import './styles/tokens.css'
 
 export default definePlugin({
   routes: [

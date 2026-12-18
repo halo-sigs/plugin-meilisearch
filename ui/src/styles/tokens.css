@@ -1,0 +1,16 @@
+@layer halo-plugins.meilisearch.theme {
+  [data-meilisearch-ui] {
+    --text-xs-fontSize: var(--text-xs, 0.75rem);
+    --text-xs-lineHeight: var(--text-xs--line-height, calc(1 / 0.75));
+    --text-sm-fontSize: var(--text-sm, 0.875rem);
+    --text-sm-lineHeight: var(--text-sm--line-height, calc(1.25 / 0.875));
+    --text-base-fontSize: var(--text-base, 1rem);
+    --text-base-lineHeight: var(--text-base--line-height, calc(1.5 / 1));
+    --text-xl-fontSize: var(--text-xl, 1.25rem);
+    --text-xl-lineHeight: var(--text-xl--line-height, calc(1.75 / 1.25));
+    --fontWeight-medium: var(--font-weight-medium, 500);
+    --fontWeight-semibold: var(--font-weight-semibold, 600);
+    --fontWeight-bold: var(--font-weight-bold, 700);
+    --meilisearch-ease: var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1));
+  }
+}

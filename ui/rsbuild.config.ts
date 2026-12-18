@@ -1,10 +1,10 @@
-import { rsbuildConfig } from '@halo-dev/ui-plugin-bundler-kit'
-import Icons from 'unplugin-icons/rspack'
+import { rsbuildConfig } from '@halo-dev/ui-plugin-bundler-kit/rsbuild'
+import type { ConfigParams, RsbuildConfig } from '@rsbuild/core'
 import { pluginSass } from '@rsbuild/plugin-sass'
-import type { RsbuildConfig } from '@rsbuild/core'
 import { UnoCSSRspackPlugin } from '@unocss/webpack/rspack'
+import Icons from 'unplugin-icons/rspack'
 
-export default rsbuildConfig({
+const config: (env: ConfigParams) => RsbuildConfig = rsbuildConfig({
   rsbuild: {
     resolve: {
       alias: {
@@ -19,4 +19,6 @@ export default rsbuildConfig({
       },
     },
   },
-}) as RsbuildConfig
+})
+
+export default config

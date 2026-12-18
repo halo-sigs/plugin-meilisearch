@@ -11,9 +11,6 @@
     --fontWeight-medium: var(--font-weight-medium, 500);
     --fontWeight-semibold: var(--font-weight-semibold, 600);
     --fontWeight-bold: var(--font-weight-bold, 700);
-    --default-transition-timingFunction: var(
-      --default-transition-timing-function,
-      cubic-bezier(0.4, 0, 0.2, 1)
-    );
+    --meilisearch-ease: var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1));
   }
 }

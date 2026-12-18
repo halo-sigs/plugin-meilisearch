@@ -79,7 +79,7 @@ const fieldDistributionItems = computed(() => {
       </template>
       <template #actions>
         <VSpace>
-          <VButton @click="refetch"> 重试 </VButton>
+          <VButton @click="refetch()"> 重试 </VButton>
           <VButton
             @click="
               $router.push({
@@ -135,7 +135,7 @@ const fieldDistributionItems = computed(() => {
             <VStatusDot
               :animate="stats.indexing"
               :text="stats.indexing ? '索引中' : '就绪'"
-              :state="stats.indexing ? 'warning' : 'success'"
+              :color="stats.indexing ? 'warning' : 'success'"
             />
           </template>
         </StatCard>
@@ -175,6 +175,6 @@ const fieldDistributionItems = computed(() => {
       </div>
     </div>
 
-    <VEmpty v-else title="暂无数据" description="无法获取索引统计信息" />
+    <VEmpty v-else title="暂无数据" message="无法获取索引统计信息" />
   </div>
 </template>

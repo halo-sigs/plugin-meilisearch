@@ -13,6 +13,7 @@ export default defineConfig({
       preflights: {
         reset: false,
         theme: false,
+        property: false,
       },
       variablePrefix: 'meilisearch-',
     }),
